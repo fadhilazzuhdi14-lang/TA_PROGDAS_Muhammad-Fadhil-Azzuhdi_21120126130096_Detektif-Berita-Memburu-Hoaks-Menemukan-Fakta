@@ -1,6 +1,6 @@
 import tkinter as tk
 from PIL import Image, ImageTk
-from Software import HalamanData
+from Software import BeritaSoftware
 
 root = tk.Tk()
 root.title("Detektif Berita!! Memburu Hoaks, Menemukan Fakta.")
@@ -14,7 +14,7 @@ CoolWallpaper_label = tk.Label(root, image=CoolWallpaper)
 CoolWallpaper_label.place(x=0, y=0, relwidth=1, relheight=1)
 
 def BukaBerita():
-    HalamanData(root)
+    BeritaSoftware(root)
 
 GambarBerita_asli = Image.open("image/software/berita.png")
 GambarBerita_after = GambarBerita_asli.resize((50,50))
@@ -37,4 +37,5 @@ berita_label = tk.Label(
     font=("Arial", 10),
 )
 berita_label.place(x=37, y=68)
+
 root.mainloop()
