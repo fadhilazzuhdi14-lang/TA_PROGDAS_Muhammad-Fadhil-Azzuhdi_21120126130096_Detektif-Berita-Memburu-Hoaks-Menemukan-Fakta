@@ -1,0 +1,10 @@
+"""Warna tampilan."""
+
+BIRU = "#0b2a5b"
+MERAH = "#c8102e"
+COKLAT_MUDA = "#d2b48c"
+COKLAT_SEDANG = "#a47c53"
+KRIM = "#faf3ea"
+COKELAT = "#3e2a14"
+ABU = "#6f6153"
+PUTIH = "#ffffff"
